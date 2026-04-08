@@ -1,0 +1,14 @@
+[
+  {
+    "username": "tien",
+    "password":123
+  },
+  {
+    "username": "thang",
+    "password": 345
+  },
+  {
+    "username": "duy",
+    "password": 567
+  }
+]

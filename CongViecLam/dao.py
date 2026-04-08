@@ -1,0 +1,15 @@
+import json
+
+def auth_user(username,password):
+    with open("../data/account.json",encoding="utf-8") as f:
+        users=json.load(f)
+
+        for u in users:
+            if u["username"]==username and u["password"]==password:
+                return True
+
+    return False
+
+
+if __name__=="__main":
+    print(auth_user("tien",123))
